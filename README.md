@@ -6,6 +6,8 @@ I design and build scalable web applications, intelligent software systems, and 
 
 Focused on clean architecture, modern development practices, backend engineering, and user-centered software design.
 
+⸻
+
 About Me
 
 * Software Engineer based in Kigali, Rwanda.
@@ -13,7 +15,7 @@ About Me
 * Interested in scalable software architecture and intelligent systems.
 * Passionate about building practical technology solutions.
 
-Tech Stack & Skills
+Technical Skills
 
 Frontend Development
 
@@ -39,13 +41,15 @@ AI & Machine Learning
   <img src="https://skillicons.dev/icons?i=pytorch,tensorflow" />
 </p>
 
-Additional AI skills: LLM Integration, RAG, Prompt Engineering, AI Agents, Vector Databases.
+Additional Skills: LLM Integration, Retrieval-Augmented Generation (RAG), Prompt Engineering, AI Agents, Vector Databases.
 
 Tools & DevOps
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=git,github,docker,linux,bash,nginx,vercel,vscode" />
 </p>
+
+⸻
 
 Currently Focused On
 
@@ -55,21 +59,25 @@ Currently Focused On
 * API Development and Integration
 * Scalable Software Solutions
 
+⸻
+
 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=irelyse&show_icons=true&hide_border=true&theme=transparent" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=irelyse&layout=compact&hide_border=true&theme=transparent" height="165" />
+  <img src="./profile/stats.svg" alt="GitHub Statistics" height="165" />
+  <img src="./profile/top-langs.svg" alt="Top Programming Languages" height="165" />
 </p>
+
+⸻
 
 Connect With Me
 
 <p align="left">
   <a href="https://github.com/irelyse">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a href="https://irelise.pages.dev/">
-    <img src="https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" />
+    <img src="https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
 </p>
 
@@ -77,19 +85,6 @@ Location: Kigali, Rwanda
 
 ⸻
 
-Building software that solves real-world problems.
-
-<!--
-**irelyse/irelyse** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <strong>Building software that solves real-world problems.</strong>
+</p>
