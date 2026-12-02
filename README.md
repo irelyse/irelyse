@@ -1,67 +1,67 @@
 Irelise
 
-Software Engineer | Full-Stack & AI Engineering
+Software Engineer | Full-Stack Development · AI Engineering · Software Architecture
 
-I design and build scalable web applications, intelligent software systems, and digital products that solve real-world problems.
+I build modern web applications, intelligent software systems, and scalable digital solutions. My work combines frontend engineering, backend development, API integration, and AI technologies to transform ideas into practical software products.
 
-Focused on clean architecture, modern development practices, backend engineering, and user-centered software design.
+I am passionate about designing reliable systems, writing maintainable code, and developing technology that solves real-world problems.
 
 ⸻
 
 About Me
 
-* Software Engineer based in Kigali, Rwanda.
-* Focused on Full-Stack Development and AI Engineering.
-* Interested in scalable software architecture and intelligent systems.
-* Passionate about building practical technology solutions.
-
-Technical Skills
-
-Frontend Development
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vite,tailwind" />
-</p>
-
-Backend Development
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi" />
-</p>
-
-Databases
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,sqlite,supabase,redis" />
-</p>
-
-AI & Machine Learning
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow" />
-</p>
-
-Additional Skills: LLM Integration, Retrieval-Augmented Generation (RAG), Prompt Engineering, AI Agents, Vector Databases.
-
-Tools & DevOps
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,bash,nginx,vercel,vscode" />
-</p>
+* Based in Kigali, Rwanda.
+* Software Engineer focused on Full-Stack Development and AI Engineering.
+* Building modern web applications and intelligent software solutions.
+* Interested in system design, scalable architectures, and cloud technologies.
+* Continuously improving my engineering skills through practical projects and experimentation.
 
 ⸻
 
-Currently Focused On
+Technical Expertise
 
-* Advanced Full-Stack Development
-* AI Engineering and LLM Systems
-* Backend Architecture
-* API Development and Integration
-* Scalable Software Solutions
+Software Development
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vite,tailwind,nodejs,express,python,fastapi" />
+</p>
+
+Data & Infrastructure
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,sqlite,supabase,redis,docker,linux,nginx,bash" />
+</p>
+
+Artificial Intelligence & Machine Learning
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,python" />
+</p>
+
+AI Engineering: LLM Integration · Retrieval-Augmented Generation (RAG) · AI Agents · Prompt Engineering · Vector Search · Model APIs · AI Application Development
+
+Engineering Tools & Platforms
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,cloudflare,figma" />
+</p>
+
+Engineering Practices: REST API Design · Database Design · Authentication · Version Control · Responsive Design · Software Architecture · Deployment & CI/CD
 
 ⸻
 
-GitHub Statistics
+Engineering Interests
+
+* Full-Stack Application Development
+* Large Language Models and AI Systems
+* Intelligent Applications and AI-powered Automation
+* Backend Engineering and API Architecture
+* Cloud Infrastructure and Application Deployment
+* Scalable and Maintainable Software Systems
+
+⸻
+
+GitHub Analytics
 
 <p align="center">
   <img src="./profile/stats.svg" alt="GitHub Statistics" height="165" />
@@ -70,7 +70,7 @@ GitHub Statistics
 
 ⸻
 
-Connect With Me
+Connect
 
 <p align="left">
   <a href="https://github.com/irelyse">
@@ -86,5 +86,5 @@ Location: Kigali, Rwanda
 ⸻
 
 <p align="center">
-  <strong>Building software that solves real-world problems.</strong>
+  <strong>Engineering ideas into impactful digital solutions.</strong>
 </p>
